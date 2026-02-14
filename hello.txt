@@ -1,2 +1,5 @@
 hey!!
 this is a sample git file staged for commit
+now it is commited
+i am making this changes so that i can check what happens
+now this updated file will be staged for commit and later commited
